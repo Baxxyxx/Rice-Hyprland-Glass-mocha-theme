@@ -1,0 +1,142 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "spacing": 6,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": [],
+    "modules-right": [
+        "pulseaudio", "network", "bluetooth", "custom/capslock", "cpu", "memory",
+        "temperature", "backlight", "battery", "custom/notification", "clock", "tray", "custom/power"
+    ],
+
+    "hyprland/workspaces": {
+        "format": "{id}",
+        "on-click": "activate",
+        "all-outputs": true
+    },
+
+    "idle_inhibitor": {
+        "format": "{icon}",
+        "format-icons": { "activated": "\uf06e", "deactivated": "\uf070" }
+    },
+
+    "pulseaudio": {
+        "format": "{icon} {volume}%  {format_source}",
+        "format-bluetooth": "\uf293 {volume}%  {format_source}",
+        "format-muted": "\uf026  {format_source}",
+        "format-source": "\uf130 {volume}%",
+        "format-source-muted": "\uf131",
+        "format-icons": {
+            "headphone": "\uf025",
+            "headset": "\uf025",
+            "default": ["\uf026", "\uf027", "\uf028"]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    "network": {
+        "format-wifi": "\uf1eb {essid} ({signalStrength}%)",
+        "format-ethernet": "\uf0e8 {ipaddr}/{cidr}",
+        "format-disconnected": "\uf071 Disconnected",
+        "tooltip-format": "{ifname} via {gwaddr}",
+        "on-click": "python3 $HOME/.config/waybar/scripts/network_menu.py",
+        "on-click-right": "nm-connection-editor"
+    },
+
+    "bluetooth": {
+        "format": "\uf293 {status}",
+        "format-disabled": "\uf294",
+        "format-connected": "\uf293 {device_alias}",
+        "tooltip-format": "{controller_alias}\n{num_connections} connected",
+        "on-click": "bluetoothctl",
+        "on-click-right": "blueman-manager"
+    },
+
+    "custom/capslock": {
+        "exec": "$HOME/.config/waybar/scripts/capslock.py",
+        "return-type": "json",
+        "format": "{}"
+    },
+
+    "cpu": {
+        "format": "\uf2db {usage}%",
+        "tooltip": false,
+        "interval": 5
+    },
+
+    "memory": {
+        "format": "\uf1c0 {}%",
+        "interval": 5
+    },
+
+    "temperature": {
+        "hwmon-name": "coretemp",
+        "input-filename": "temp1_input",
+        "critical-threshold": 80,
+        "format": "{icon} {temperatureC}°C",
+        "format-icons": ["\uf2cb", "\uf2c9", "\uf2c7"],
+        "interval": 5
+    },
+
+    "backlight": {
+        "format": "{icon} {percent}%",
+        "format-icons": ["\uf186", "\uf185"],
+        "min-brightness": 1
+    },
+
+    "battery": {
+        "states": { "warning": 30, "critical": 15 },
+        "format": "{icon} {capacity}%",
+        "format-charging": "\uf0e7 {capacity}%",
+        "format-plugged": "\uf1e6 {capacity}%",
+        "on-click": "$HOME/.config/waybar/scripts/tlp-menu.sh",
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"]
+    },
+
+    "custom/notification": {
+        "tooltip": true,
+        "format": "{icon}",
+        "format-icons": {
+            "notification": "󱅫",
+            "none": "󰂜",
+            "dnd-notification": "󰂠",
+            "dnd-none": "󰪓",
+            "inhibited-notification": "󰂛",
+            "inhibited-none": "󰪑",
+            "dnd-inhibited-notification": "󰂛",
+            "dnd-inhibited-none": "󰪑"
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "on-click-middle": "swaync-client -d -sw",
+        "escape": true
+    },
+
+    "clock": {
+        "format": "\uf017 {:%H:%M}",
+        "format-alt": "\uf073 {:%Y-%m-%d}",
+        "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    },
+
+    "tray": { "spacing": 10 },
+
+    "custom/power": {
+        "format": "\uf011",
+        "tooltip": false,
+        "menu": "on-click",
+        "menu-file": "$HOME/.config/waybar/power_menu.xml",
+        "menu-actions": {
+            "shutdown": "systemctl poweroff",
+            "reboot": "systemctl reboot",
+            "suspend": "systemctl suspend"
+        }
+    }
+}

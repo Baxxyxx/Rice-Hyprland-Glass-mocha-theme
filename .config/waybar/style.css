@@ -1,0 +1,131 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #cdd6f4;
+}
+
+.modules-left,
+.modules-right {
+    background-color: rgba(30, 30, 46, 0.40);
+    border: 1px solid rgba(205, 214, 244, 0.12);
+    border-radius: 12px;
+    padding: 2px 6px;
+}
+
+#workspaces,
+#window,
+#custom-notification,
+#clock,
+#network,
+#bluetooth,
+#custom-capslock,
+#pulseaudio,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#idle_inhibitor,
+#custom-power,
+#tray {
+    padding: 0 10px;
+    color: #bac2de;
+    background: transparent;
+}
+
+#workspaces { padding: 0; }
+
+#workspaces button {
+    padding: 0 9px;
+    margin: 3px 2px;
+    color: #7f849c;
+    background: transparent;
+    border-radius: 8px;
+    transition: all 150ms ease;
+}
+
+#workspaces button:hover {
+    background-color: rgba(205, 214, 244, 0.08);
+    color: #cdd6f4;
+}
+
+#workspaces button.active {
+    background-color: rgba(137, 180, 250, 0.22);
+    border: 1px solid rgba(137, 180, 250, 0.35);
+    color: #ffffff;
+}
+
+#workspaces button.urgent {
+    background-color: rgba(243, 139, 168, 0.30);
+    color: #f38ba8;
+}
+
+#window { color: #7f849c; }
+#custom-notification { color: #cdd6f4; }
+#custom-notification.notification { color: #89b4fa; }
+#custom-notification.dnd-none,
+#custom-notification.dnd-notification,
+#custom-notification.dnd-inhibited-none,
+#custom-notification.dnd-inhibited-notification { color: #f9e2af; }
+#clock { color: #cdd6f4; font-weight: bold; }
+
+#network         { color: #89b4fa; }
+#custom-capslock { color: #7f849c; font-weight: bold; }
+#custom-capslock.locked { color: #f9e2af; }
+#custom-capslock.unlocked { color: #7f849c; }
+#pulseaudio      { color: #b4befe; }
+#cpu             { color: #94e2d5; }
+#memory          { color: #cba6f7; }
+#temperature     { color: #fab387; }
+#backlight       { color: #f9e2af; }
+#battery         { color: #a6e3a1; }
+#idle_inhibitor  { color: #7f849c; }
+#idle_inhibitor.activated { color: #f9e2af; }
+#custom-power    { color: #f38ba8; }
+
+#battery.charging { color: #a6e3a1; }
+#battery.warning:not(.charging)  { color: #f9e2af; }
+#battery.critical:not(.charging) { color: #f38ba8; }
+#temperature.critical { color: #f38ba8; }
+
+#network.disconnected,
+#pulseaudio.muted { color: #6c7086; }
+
+#clock:hover,
+#custom-notification:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#backlight:hover,
+#custom-power:hover {
+    background-color: rgba(205, 214, 244, 0.06);
+    border-radius: 8px;
+}
+
+tooltip {
+    background-color: rgba(30, 30, 46, 0.85);
+    border: 1px solid rgba(205, 214, 244, 0.15);
+    border-radius: 10px;
+}
+tooltip label { color: #cdd6f4; }
+
+menu {
+    background-color: rgba(30, 30, 46, 0.90);
+    border: 1px solid rgba(205, 214, 244, 0.15);
+    border-radius: 10px;
+    padding: 4px;
+}
+menuitem { padding: 4px 10px; border-radius: 6px; color: #cdd6f4; }
+menuitem:hover { background-color: rgba(137, 180, 250, 0.22); }
+
+.modules-center { background: transparent; border: none; padding: 0; margin: 0; }

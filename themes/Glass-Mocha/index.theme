@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Glass Mocha
+Comment=Glass Mocha (paleta Waybar / glass) aplicado solo a Lutris
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Glass-Mocha
+IconTheme=Papirus-Dark
+CursorTheme=breeze_cursors
+ButtonLayout=close,minimize,maximize:menu

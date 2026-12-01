@@ -1,0 +1,18 @@
+# Font and theme
+font-family = "JetBrainsMono Nerd Font"
+font-size = 13
+theme = "Glass Mocha"
+
+# Wayland / Hyprland integration
+window-decoration = false
+background-opacity = 0.70
+window-padding-x = 8
+window-padding-y = 8
+
+# Explicit Zsh integration
+shell-integration = zsh
+confirm-close-surface = false
+
+# integrate oh-my-posh with zsh
+command = /usr/bin/zsh -l -i
+

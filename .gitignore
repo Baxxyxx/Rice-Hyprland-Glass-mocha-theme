@@ -1,0 +1,15 @@
+# Backups and temporary files
+*.bak
+*.bak-*
+*.log
+*.tmp
+.env
+**/env
+
+# Python
+__pycache__/
+*.pyc
+
+# Desktop clutter
+.DS_Store
+Thumbs.db

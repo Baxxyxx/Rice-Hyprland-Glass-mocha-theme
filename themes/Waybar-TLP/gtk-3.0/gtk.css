@@ -1,0 +1,143 @@
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained-dark.css");
+
+@define-color theme_bg_color rgba(30, 30, 46, 0.40);
+@define-color theme_base_color rgba(30, 30, 46, 0.55);
+@define-color theme_fg_color #cdd6f4;
+@define-color theme_text_color #cdd6f4;
+@define-color theme_selected_bg_color #89b4fa;
+@define-color theme_selected_fg_color #1e1e2e;
+@define-color theme_focused_bg_color rgba(49, 50, 68, 0.62);
+@define-color theme_unfocused_bg_color rgba(30, 30, 46, 0.30);
+@define-color borders rgba(205, 214, 244, 0.12);
+@define-color warning_color #f9e2af;
+@define-color error_color #f38ba8;
+
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+}
+
+window,
+window.background,
+.background {
+  background-color: rgba(30, 30, 46, 0.40);
+  color: #cdd6f4;
+  border: 1px solid rgba(205, 214, 244, 0.12);
+  border-radius: 12px;
+}
+
+headerbar,
+.titlebar {
+  background-color: rgba(30, 30, 46, 0.55);
+  color: #cdd6f4;
+  border: none;
+  box-shadow: none;
+}
+
+menubar,
+menu,
+.menu {
+  background-color: rgba(30, 30, 46, 0.92);
+  color: #cdd6f4;
+  border: 1px solid rgba(205, 214, 244, 0.12);
+}
+
+notebook,
+stack,
+viewport,
+scrolledwindow,
+treeview,
+list,
+listbox {
+  background-color: transparent;
+  background-image: none;
+}
+
+treeview.view {
+  background-color: transparent;
+  color: #cdd6f4;
+}
+
+treeview.view:selected {
+  background-color: rgba(137, 180, 250, 0.25);
+  color: #ffffff;
+}
+
+button {
+  background-color: rgba(49, 50, 68, 0.55);
+  color: #cdd6f4;
+  border: 1px solid rgba(205, 214, 244, 0.12);
+  border-radius: 8px;
+}
+
+button:hover {
+  background-color: rgba(137, 180, 250, 0.22);
+  color: #ffffff;
+}
+
+button:active,
+button:checked {
+  background-color: rgba(137, 180, 250, 0.30);
+  color: #ffffff;
+}
+
+entry,
+spinbutton,
+combobox {
+  background-color: rgba(49, 50, 68, 0.55);
+  color: #ffffff;
+  caret-color: #89b4fa;
+  border: 1px solid rgba(205, 214, 244, 0.12);
+  border-radius: 8px;
+}
+
+entry:focus,
+spinbutton:focus {
+  border-color: rgba(137, 180, 250, 0.55);
+}
+
+checkbutton,
+radiobutton {
+  color: #cdd6f4;
+}
+
+switch {
+  border-radius: 8px;
+}
+
+switch:checked {
+  background-color: #89b4fa;
+}
+
+separator {
+  background-color: rgba(205, 214, 244, 0.12);
+}
+
+tooltip {
+  background-color: rgba(30, 30, 46, 0.94);
+  color: #cdd6f4;
+  border: 1px solid rgba(205, 214, 244, 0.12);
+  border-radius: 8px;
+}
+
+label,
+button,
+button label,
+menuitem,
+treeview.view {
+  text-shadow:
+    1px 1px 2px #000,
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000;
+}
+
+#validEntry {
+  color: #ffffff;
+  background-color: #a6e3a1;
+}
+
+#invalidEntry {
+  color: #ffffff;
+  background-color: #f38ba8;
+}

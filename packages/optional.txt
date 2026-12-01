@@ -1,0 +1,14 @@
+# Optional applications. The installer asks one by one.
+# Format: label = packages
+#
+# cmus     = cmus
+# cava     = cava
+# lutris   = lutris
+# steam    = steam steam-devices   (requires the [multilib] repository)
+# discord  = discord
+# btop     = btop
+# obsidian = obsidian
+
+# Extras that are not prompted for, but the rice uses when installed:
+# tlp tlpui   -> power panel for the Waybar battery module
+# sddm        -> only if you want to apply the login screen theme

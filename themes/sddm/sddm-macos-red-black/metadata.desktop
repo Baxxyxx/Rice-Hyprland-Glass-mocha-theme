@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=macOS Red Black
+Description=Red and black macOS-style SDDM theme
+Type=sddm-theme
+Author=S0LYER
+Version=1.0
+License=Unlicense
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=sddm-macos-red-black
+Theme-API=2.0
+QtVersion=6

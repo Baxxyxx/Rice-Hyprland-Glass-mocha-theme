@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Waybar-TLP
+Comment=Waybar-matched TLPUI theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Waybar-TLP
+MetacityTheme=Adwaita
+IconTheme=Adwaita
+CursorTheme=Adwaita

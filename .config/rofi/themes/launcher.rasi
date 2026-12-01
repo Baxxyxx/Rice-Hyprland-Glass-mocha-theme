@@ -1,0 +1,63 @@
+configuration {
+    show-icons: true;
+    drun-display-format: "{name}";
+}
+
+* { font: "JetBrainsMono Nerd Font 11"; }
+
+window {
+    location: center;
+    width: 480px;
+    background-color: #1e1e2e66;
+    border: 1px;
+    border-color: #cdd6f41f;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+mainbox {
+    spacing: 8px;
+    background-color: transparent;
+    children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+    background-color: #3132448C;
+    border-radius: 8px;
+    padding: 8px 12px;
+    spacing: 8px;
+    children: [ "prompt", "entry" ];
+}
+prompt { enabled: false; }
+entry {
+    placeholder: "Buscar aplicación...";
+    placeholder-color: #7f849c;
+    text-color: #cdd6f4;
+    background-color: transparent;
+}
+
+listview {
+    lines: 6;
+    columns: 1;
+    fixed-height: true;
+    scrollbar: false;
+    spacing: 3px;
+    background-color: transparent;
+}
+
+element {
+    padding: 8px 10px;
+    spacing: 8px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: #bac2de;
+}
+element selected {
+    background-color: #89b4fa38;
+    border: 1px;
+    border-color: #89b4fa59;
+    text-color: #ffffff;
+}
+
+element-icon { size: 28px; background-color: transparent; }
+element-text { vertical-align: 0.5; background-color: transparent; text-color: inherit; }

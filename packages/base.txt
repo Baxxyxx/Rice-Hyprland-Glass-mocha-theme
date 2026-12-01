@@ -1,0 +1,98 @@
+# Base packages for the rice (official Arch Linux repositories).
+# One package per line; empty lines and lines starting with # are ignored.
+
+# --- Compositor and Wayland session ---
+hyprland
+hypridle
+hyprlock
+uwsm
+xorg-xwayland
+qt5-wayland
+qt6-wayland
+
+# --- Bar, launcher, notifications and power menu ---
+waybar
+rofi
+swaync
+
+# --- Terminal, files and TUI ---
+ghostty
+yazi
+fastfetch
+
+# --- Screenshots and clipboard ---
+grim
+slurp
+wl-clipboard
+cliphist
+
+# --- Wallpapers ---
+awww
+
+# --- GTK/Qt theme ---
+qt6ct
+nwg-look
+gtk3
+gtk4
+papirus-icon-theme
+breeze
+breeze-cursors
+
+# --- Fonts ---
+noto-fonts
+noto-fonts-emoji
+noto-fonts-cjk
+ttf-jetbrains-mono-nerd
+ttf-nerd-fonts-symbols
+ttf-nerd-fonts-symbols-mono
+
+# --- Audio, brightness and multimedia ---
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+pavucontrol
+playerctl
+brightnessctl
+libnotify
+
+# --- Network and Bluetooth ---
+networkmanager
+nm-connection-editor
+bluez
+bluez-utils
+blueman
+
+# --- Portals and polkit ---
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+polkit-kde-agent
+
+# --- Script utilities ---
+jq
+python
+python-gobject
+gtk-layer-shell
+xdg-user-dirs
+xdg-utils
+
+# --- Viewers and archive files (mimeapps.list) ---
+imv
+zathura
+zathura-pdf-poppler
+ark
+
+# --- Yazi and desktop dependencies ---
+fzf
+fd
+ripgrep
+zoxide
+ffmpeg
+7zip
+poppler
+imagemagick
+
+# --- Shell ---
+zsh
+git

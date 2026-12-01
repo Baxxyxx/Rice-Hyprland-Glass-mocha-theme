@@ -1,0 +1,6 @@
+# Packages that are not in the official repositories (AUR).
+# The installer uses yay or paru; if neither exists it offers to install yay-bin.
+
+oh-my-posh
+pokemon-colorscripts-git
+wlogout
